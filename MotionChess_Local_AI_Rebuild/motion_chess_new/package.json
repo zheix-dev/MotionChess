@@ -1,0 +1,18 @@
+{
+  "name": "motion-chess-local-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motion Chess — browser-local AI referee and online chess prototype",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
